@@ -1,3 +1,30 @@
+Hi, I'm Priyanshu Ranjan 👋
+
+Aspiring Data Analyst | Python Developer | AI/ML Enthusiast
+
+🎓 B.Tech Computer Science Engineering Student (2027)
+📍 Jaipur, Rajasthan, India
+
+I'm passionate about transforming raw data into meaningful insights and building practical solutions using Python, SQL, Data Analytics and AI.
+
+Currently, I'm improving my skills in Data Analytics, Machine Learning, Business Intelligence and AI-powered applications.
+
+🚀 About Me
+
+📊 Interested in Data Analytics, Business Intelligence and AI/ML.
+
+🐍 Working with Python, SQL, Pandas and NumPy.
+
+📈 Building interactive dashboards using Power BI.
+
+🗄️ Practicing database management with PostgreSQL and MySQL.
+
+🤖 Exploring Machine Learning and AI applications.
+
+💻 Building real-world projects to improve my technical skills.
+
+🎯 Goal: Become a skilled Data Analyst and AI-powered problem solver.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/priyanshu-ranjan-247756286) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshu.ranjan1235@gmail.com) 
